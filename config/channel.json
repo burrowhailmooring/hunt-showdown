@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Hunt Showdown Cheat",
+  "vendor": "Crytek",
+  "build": "2.6.1",
+  "archive": {
+    "name": "Hunt_external_2.6.1.exe",
+    "size": "38 mb",
+    "password": "BlCxvXM7QC",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
