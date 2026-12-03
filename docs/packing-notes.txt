@@ -1,0 +1,16 @@
+# packing notes
+
+01 sign 2.6.1 aaab
+02 patch 2.6.1 e235
+03 delta 2.6.1 5d46
+04 cut 2.6.1 c07c
+05 asset 2.6.1 4700
+06 tag 2.6.1 04eb
+07 rebuild 2.6.1 ac62
+08 mirror 2.6.1 8d0a
+09 checksum 2.6.1 7a7a
+10 verify 2.6.1 6541
+11 pack 2.6.1 c0a1
+12 stage 2.6.1 f5f1
+13 audit 2.6.1 be1a
+14 upload 2.6.1 d327
